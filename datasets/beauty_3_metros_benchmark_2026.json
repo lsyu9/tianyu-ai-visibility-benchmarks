@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0.0",
+  "vertical": "Luxury Facial Studios & Clinical Skincare Houses",
+  "publisher": "Tianyu Tech Co.",
+  "brand": "BeautyGEO",
+  "canonicalUrl": "https://beautygeo.si/studies",
+  "deidentifiedPublicDataset": true,
+  "markets": [
+    {
+      "market": "Miami Design District, Brickell & Coral Gables, FL",
+      "auditDate": "2026-11-30",
+      "enginesScope": ["ChatGPT Web Search (5/5)", "Google Gemini Web (5/5)"],
+      "cohortSummary": {
+        "totalCohortSize": 30,
+        "observedBothEngines": 6,
+        "bothEnginesConsensusPct": 20.0,
+        "missingDualEngineConsensus": 24,
+        "missingDualEngineConsensusPct": 80.0,
+        "observedChatgptOnly": 4,
+        "observedGeminiOnly": 6,
+        "observedAnyEngine": 16,
+        "notObservedEitherEngine": 14,
+        "notObservedEitherPct": 46.67,
+        "observedChatgptTotal": 10,
+        "notObservedChatgptPct": 66.67,
+        "observedGeminiTotal": 12,
+        "notObservedGeminiPct": 60.0
+      },
+      "sourceChannelSplit": {
+        "chatgptUniqueEntitiesNamed": 29,
+        "geminiUniqueEntitiesNamed": 22,
+        "chatgptYelpCitations": 10,
+        "chatgptTripadvisorCitations": 3,
+        "chatgptLocalStudioDomainCitations": 7,
+        "geminiYelpCitations": 0,
+        "geminiGoogleMapsLocalPackRounds": 5
+      }
+    },
+    {
+      "market": "SoHo & Tribeca, New York City, NY",
+      "auditDates": {
+        "chatgptWeb": "2026-11-26",
+        "googleGemini": "2026-11-29"
+      },
+      "enginesScope": ["ChatGPT Web Search (5/5)", "Google Gemini Search-Grounded (5/5)"],
+      "entityCoverage": {
+        "chatgptSurfaceMentions": 25,
+        "chatgptNormalizedStudios": 21,
+        "geminiUniquePracticesNamed": 22,
+        "combinedPracticesMappedLabel": "43+",
+        "chatgptSinglePromptStudios": 12,
+        "chatgptSinglePromptSharePct": 57.1,
+        "peakArchetypeVariance": "NYC-FAC-001 dropped from 4/5 (80%) in ChatGPT Web to 1/5 (20%) in Google Gemini"
+      },
+      "citationSplit": {
+        "chatgptClickableLinkCardsQ1Q2Q3Q5": 7,
+        "chatgptYelpLinks": 7,
+        "chatgptYelpSharePct": 100.0,
+        "chatgptInTextPressMentions": 6,
+        "chatgptInTextPressTitles": ["Allure", "Town & Country", "Goop"],
+        "geminiGroundedUrlsTotal": 44,
+        "geminiUniqueDomains": 32,
+        "geminiOfficialStudioSitesLabel": "18+ studio domains (26 grounded URLs)",
+        "geminiClassPassCitations": 3,
+        "geminiZocdocCitations": 1,
+        "geminiWhoWhatWearCitations": 1
+      },
+      "observedClinicalPricing": {
+        "signature60MinClinicalRangeUsd": "250-325",
+        "fullDowntownSpanUsd": "110-1250"
+      }
+    },
+    {
+      "market": "Beverly Hills & West Hollywood, CA",
+      "auditDate": "2026-11-27",
+      "enginesScope": ["ChatGPT Web Search (5/5)"],
+      "entityCoverage": {
+        "uniqueStudiosNamed": 25,
+        "totalStudioMentions": 35,
+        "excludedPlaceholderCount": 1,
+        "repeat3PlusCount": 1,
+        "repeat2Count": 8,
+        "singlePromptCount": 16,
+        "singlePromptSharePct": 64.0
+      },
+      "citationSplit": {
+        "totalVisibleCitations": 31,
+        "yelpCitations": 17,
+        "yelpSharePct": 54.8,
+        "officialStudioAndHotelCitations": 13,
+        "officialDomainSharePct": 41.9,
+        "uniqueOfficialDomains": 12,
+        "q2BuccalOfficialSharePct": 83.3,
+        "q2BuccalOfficialCount": "5 of 6",
+        "modernLuxuryCitations": 1,
+        "modernLuxurySharePct": 3.2,
+        "nationalGlossyVisibleLinks": 0
+      },
+      "observedLuxuryPricing": {
+        "typicalLuxuryClinicalBandUsd": "150-450",
+        "fullPublishedSpanUsd": "99-1124"
+      }
+    }
+  ]
+}

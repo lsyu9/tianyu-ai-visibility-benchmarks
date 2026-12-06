@@ -1,0 +1,4 @@
+market,state,audit_date,engines_scope,cohort_size,chatgpt_entities_named,gemini_entities_named,both_engines_consensus_count,missing_consensus_pct,absent_both_pct,chatgpt_yelp_citations,chatgpt_official_domain_citations,gemini_maps_rounds,typical_clinical_price_band_usd
+Miami Design District and Brickell,FL,2026-11-30,ChatGPT Web + Google Gemini Web,30,29,22,6,80.0,46.67,10,7,5,NA
+NYC SoHo and Tribeca,NY,2026-11-29,ChatGPT Web (Nov 26) + Google Gemini (Nov 29),43,21,22,NA,NA,NA,7,0,0,250-325
+Beverly Hills and West Hollywood,CA,2026-11-27,ChatGPT Web Search,25,25,NA,NA,NA,NA,17,13,NA,150-450

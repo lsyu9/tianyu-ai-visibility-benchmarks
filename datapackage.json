@@ -1,0 +1,124 @@
+{
+  "profile": "tabular-data-package",
+  "name": "tianyu-ai-visibility-benchmarks",
+  "title": "U.S. Healthcare & Luxury Beauty AI Search Visibility Benchmarks (2026)",
+  "description": "Anonymized 12-metro U.S. benchmark dataset measuring ChatGPT Web Search and Google Gemini recommendations, third-party directory lock-in, and first-party domain citations across Dental Implants (DentalGEO), Medical Aesthetics (MedSpaGEO), and Luxury Beauty Studios (BeautyGEO).",
+  "version": "1.0.0",
+  "homepage": "https://dentalgeo.si/studies",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Tianyu Tech Co.",
+      "role": "publisher",
+      "path": "https://dentalgeo.si"
+    }
+  ],
+  "keywords": [
+    "generative engine optimization",
+    "ai search visibility",
+    "chatgpt search",
+    "google gemini",
+    "dental implants",
+    "medical spa",
+    "luxury beauty",
+    "citation analysis"
+  ],
+  "sources": [
+    { "title": "DentalGEO Studies", "path": "https://dentalgeo.si/studies" },
+    { "title": "MedSpaGEO Studies", "path": "https://medspageo.si/studies" },
+    { "title": "BeautyGEO Studies", "path": "https://beautygeo.si/studies" }
+  ],
+  "resources": [
+    {
+      "name": "portfolio_summary_12_metros_csv",
+      "path": "datasets/portfolio_summary_12_metros_2026.csv",
+      "title": "12-Metro Cross-Vertical AI Visibility Summary (CSV)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "vertical", "type": "string", "description": "Vertical identifier (dental, medspa, beauty)" },
+          { "name": "metro", "type": "string", "description": "U.S. metropolitan market" },
+          { "name": "state", "type": "string", "description": "Two-letter U.S. state code" },
+          { "name": "audit_date", "type": "date", "description": "ISO-8601 observation date" },
+          { "name": "engines_scope", "type": "string", "description": "AI engines evaluated" },
+          { "name": "cms_npi_mapped", "type": "integer", "description": "CMS NPI practices indexed (0 for non-CMS beauty vertical)" },
+          { "name": "cohort_evaluated", "type": "integer", "description": "Number of practices or studio archetypes evaluated" },
+          { "name": "prompts_tested", "type": "integer", "description": "Buyer prompts tested per engine" },
+          { "name": "not_observed_both_count", "type": "string", "description": "Cohort entities absent in both engines (or NA)" },
+          { "name": "not_observed_both_pct", "type": "string", "description": "Zero-click shortlist gap percentage (or NA)" },
+          { "name": "chatgpt_unique_entities", "type": "string", "description": "Unique entities named in ChatGPT Web" },
+          { "name": "gemini_unique_entities", "type": "string", "description": "Unique entities named in Google Gemini" },
+          { "name": "chatgpt_yelp_citations", "type": "string", "description": "Yelp URLs cited by ChatGPT Web" },
+          { "name": "gemini_yelp_citations", "type": "string", "description": "Yelp URLs cited by Google Gemini" },
+          { "name": "gemini_maps_rounds", "type": "string", "description": "Rounds triggering Google Maps Local Pack in Gemini" },
+          { "name": "study_url", "type": "string", "description": "Canonical study URL" },
+          { "name": "source_dataset_url", "type": "string", "description": "Canonical public JSON dataset URL" }
+        ]
+      }
+    },
+    {
+      "name": "portfolio_summary_12_metros_json",
+      "path": "datasets/portfolio_summary_12_metros_2026.json",
+      "title": "12-Metro Cross-Vertical AI Visibility Summary (JSON)",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "dental_5_metros_benchmark_csv",
+      "path": "datasets/dental_5_metros_benchmark_2026.csv",
+      "title": "DentalGEO 5-Metro Implant Benchmark (CSV)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "dental_5_metros_benchmark_json",
+      "path": "datasets/dental_5_metros_benchmark_2026.json",
+      "title": "DentalGEO 5-Metro Implant Benchmark (JSON)",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "medspa_4_metros_benchmark_csv",
+      "path": "datasets/medspa_4_metros_benchmark_2026.csv",
+      "title": "MedSpaGEO 4-Metro Medical Aesthetics Benchmark (CSV)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "medspa_4_metros_benchmark_json",
+      "path": "datasets/medspa_4_metros_benchmark_2026.json",
+      "title": "MedSpaGEO 4-Metro Medical Aesthetics Benchmark (JSON)",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "beauty_3_metros_benchmark_csv",
+      "path": "datasets/beauty_3_metros_benchmark_2026.csv",
+      "title": "BeautyGEO 3-Metro Luxury Facial Studios Benchmark (CSV)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "beauty_3_metros_benchmark_json",
+      "path": "datasets/beauty_3_metros_benchmark_2026.json",
+      "title": "BeautyGEO 3-Metro Luxury Facial Studios Benchmark (JSON)",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}

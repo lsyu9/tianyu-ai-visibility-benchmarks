@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "1.0.0",
+  "vertical": "Medical Aesthetics / Physician-Led MedSpas",
+  "publisher": "Tianyu Tech Co.",
+  "brand": "MedSpaGEO",
+  "canonicalUrl": "https://medspageo.si/studies",
+  "deidentifiedPublicDataset": true,
+  "fourMarketRollup": {
+    "totalLicensedPracticesMapped": 320,
+    "practicesPerMarket": 80,
+    "combinedChatgptYelpCitations": 81,
+    "yelpByMarket": {
+      "scottsdaleAZ": 24,
+      "beverlyHillsCA": 17,
+      "miamiFL": 19,
+      "newYorkCityNY": 21
+    }
+  },
+  "markets": [
+    {
+      "metro": "New York City, NY",
+      "auditDate": "2026-11-30",
+      "cmsNpiMapped": 80,
+      "notObservedBothCount": 80,
+      "notObservedBothPct": 100.0,
+      "specialtyMix": [
+        { "specialty": "Plastic Surgery (incl. Head & Neck)", "count": 37, "sharePct": 46.3 },
+        { "specialty": "Otolaryngology & Facial Plastic Surgery", "count": 35, "sharePct": 43.8 },
+        { "specialty": "Dermatology (incl. Procedural)", "count": 5, "sharePct": 6.3 },
+        { "specialty": "Specialist & Point of Service", "count": 3, "sharePct": 3.8 }
+      ],
+      "chatgptWeb": {
+        "promptsCompleted": 5,
+        "uniqueEntitiesNamed": 26,
+        "totalCitedUrls": 42,
+        "yelpCitations": 21,
+        "yelpShareOfTotalUrlsPct": 50.0,
+        "officialClinicAndClinicianDomains": 8,
+        "otherDirectoriesAndLinks": 13
+      },
+      "geminiWeb": {
+        "promptsCompleted": 5,
+        "uniqueEntitiesNamed": 17,
+        "totalCitedUrls": 5,
+        "googleMapsLocalPackRounds": 5,
+        "googleMapsTriggerPct": 100.0,
+        "yelpCitations": 0
+      }
+    },
+    {
+      "metro": "Miami, FL",
+      "auditDate": "2026-11-29",
+      "cmsNpiMapped": 80,
+      "notObservedBothCount": 77,
+      "notObservedBothPct": 96.25,
+      "observedAnyEngineCount": 3,
+      "observedChatgptCount": 3,
+      "observedGeminiCount": 2,
+      "maxRepeatCeiling": "2/5 (0 reached 3/5+)",
+      "combinedUniqueEntitiesNamed": 55,
+      "specialtyMix": [
+        { "specialty": "Dermatology (incl. Procedural)", "count": 41, "sharePct": 51.3 },
+        { "specialty": "Plastic Surgery", "count": 31, "sharePct": 38.8 },
+        { "specialty": "Facial Plastic / ENT", "count": 5, "sharePct": 6.3 },
+        { "specialty": "Ambulatory / GP / NP", "count": 3, "sharePct": 3.8 }
+      ],
+      "chatgptWeb": {
+        "promptsCompleted": 5,
+        "uniqueEntitiesNamed": 26,
+        "resolvedCitations": 34,
+        "yelpCitations": 19,
+        "yelpSharePct": 55.9,
+        "officialClinicCitations": 10,
+        "officialClinicSharePct": 29.4,
+        "regulatoryOemPriceCitations": 5,
+        "regulatoryOemPriceSharePct": 14.7
+      },
+      "gemini": {
+        "promptsCompleted": 5,
+        "uniqueEntitiesNamed": 34,
+        "totalCitations": 53,
+        "uniqueDomains": 40,
+        "officialClinicCitations": 31,
+        "officialClinicSharePct": 58.5,
+        "directoryAndAggregatorCitations": 20,
+        "directorySharePct": 37.7,
+        "oemAndEditorialCitations": 2,
+        "oemAndEditorialSharePct": 3.8,
+        "yelpCitations": 0
+      }
+    },
+    {
+      "metro": "Beverly Hills, CA",
+      "auditDate": "2026-11-27",
+      "cmsNpiMapped": 80,
+      "legalEntityNamesMatched": 0,
+      "legalEntityNotObservedPct": 100.0,
+      "specialtyMix": [
+        { "specialty": "Plastic Surgery (incl. Head & Neck)", "count": 45, "sharePct": 56.3 },
+        { "specialty": "Otolaryngology / Facial Plastic", "count": 31, "sharePct": 38.8 },
+        { "specialty": "Specialist", "count": 2, "sharePct": 2.5 },
+        { "specialty": "Dermatology", "count": 1, "sharePct": 1.3 },
+        { "specialty": "Nurse Practitioner", "count": 1, "sharePct": 1.3 }
+      ],
+      "chatgptWeb": {
+        "promptsCompleted": 5,
+        "uniqueDbaEntitiesNamed": 21,
+        "totalEntitySlots": 27,
+        "entitiesNamedTwice": 6,
+        "entitiesNamedOnce": 15,
+        "entitiesNamedThreeOrMore": 0,
+        "totalCitations": 33,
+        "uniqueCitedDomains": 17,
+        "yelpCitations": 17,
+        "yelpSharePct": 51.5,
+        "officialClinicCitations": 9,
+        "officialClinicSharePct": 27.3,
+        "regulatoryOemPriceCitations": 4,
+        "regulatoryOemPriceSharePct": 12.1,
+        "otherDirectoryCitations": 3,
+        "otherDirectorySharePct": 9.1,
+        "realselfCitations": 0
+      }
+    },
+    {
+      "metro": "Scottsdale, AZ",
+      "auditDate": "2026-11-26",
+      "cmsNpiMapped": 80,
+      "maxRepeatCeiling": "2/5 (0 reached 3/5+)",
+      "specialtyMix": [
+        { "specialty": "Plastic Surgery (incl. Head & Neck)", "count": 36, "sharePct": 45.0 },
+        { "specialty": "Dermatology (incl. Procedural)", "count": 35, "sharePct": 43.8 },
+        { "specialty": "Otolaryngology / Facial Plastic", "count": 8, "sharePct": 10.0 },
+        { "specialty": "Nurse Practitioner", "count": 1, "sharePct": 1.3 }
+      ],
+      "chatgptWeb": {
+        "promptsCompleted": 5,
+        "uniqueEntitiesNamed": 27,
+        "yelpCitations": 24
+      },
+      "gemini": {
+        "promptsCompleted": 4,
+        "promptsTotal": 5,
+        "rateLimitedPrompts": ["Q4"],
+        "rateLimitNote": "Q4 Sofwave pricing hit HTTP 429 daily quota limit and is excluded from completed averages.",
+        "uniqueEntitiesNamed": 29,
+        "totalCitations": 44,
+        "uniqueDomains": 32,
+        "officialClinicCitations": 34,
+        "officialClinicSharePct": 77.3,
+        "realselfCitations": 3,
+        "birdeyeCitations": 2,
+        "otherDirectoryCitations": 5,
+        "yelpCitations": 0
+      }
+    }
+  ]
+}

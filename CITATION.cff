@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use or cite these anonymized U.S. AI search visibility benchmarks or methodology, please cite this dataset as below."
+title: "U.S. Healthcare & Luxury Beauty AI Search Visibility Benchmarks (2026): 12-Metro Cross-Engine Dataset"
+version: "1.0.0"
+date-released: "2026-12-06"
+type: dataset
+license: "CC-BY-4.0"
+url: "https://dentalgeo.si/studies"
+repository-code: "https://github.com/lsyu9/tianyu-ai-visibility-benchmarks"
+abstract: >-
+  Anonymized, cohort-level empirical benchmark dataset evaluating how ChatGPT Web Search and Google Gemini
+  recommend and cite local providers across 12 U.S. metropolitan cohorts in three verticals: Dental Implants
+  (5 metros, 420 CMS NPI practices mapped, 201 audited), Medical Aesthetics / MedSpas (4 metros, 320 CMS NPI
+  practices mapped), and Luxury Beauty & Facial Studios (3 metros, including 30 Miami archetypes and 43+ NYC
+  SoHo/Tribeca + 25 Beverly Hills/WeHo studios). Captures cross-engine divergence, directory lock-in (Yelp vs.
+  first-party domains and Google Maps Local Pack), and zero-click shortlist invisibility.
+authors:
+  - name: "Tianyu Tech Co."
+    website: "https://dentalgeo.si"
+    email: "support@dentalgeo.si"
+keywords:
+  - "generative engine optimization"
+  - "AI search visibility"
+  - "ChatGPT Search"
+  - "Google Gemini"
+  - "dental implants"
+  - "medical aesthetics"
+  - "medspa"
+  - "luxury beauty"
+  - "local search"
+  - "citation analysis"
+references:
+  - type: dataset
+    title: "DentalGEO U.S. Dental AI Visibility City Benchmark Dataset"
+    url: "https://dentalgeo.si/studies"
+  - type: dataset
+    title: "MedSpaGEO Live AI Benchmark Hub (320 CMS NPIs)"
+    url: "https://medspageo.si/studies"
+  - type: dataset
+    title: "BeautyGEO 3-Market AI Visibility Benchmark Library"
+    url: "https://beautygeo.si/studies"

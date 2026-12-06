@@ -1,0 +1,13 @@
+vertical,metro,state,audit_date,engines_scope,cms_npi_mapped,cohort_evaluated,prompts_tested,not_observed_both_count,not_observed_both_pct,chatgpt_unique_entities,gemini_unique_entities,chatgpt_yelp_citations,gemini_yelp_citations,gemini_maps_rounds,study_url,source_dataset_url
+dental,Beverly Hills,CA,2026-11-30,dual_engine_chatgpt_gemini,80,80,5,76,95.0,20,19,20,0,2,https://dentalgeo.si/for/beverly-hills-implants,https://dentalgeo.si/data/beverly-hills-implants-benchmark-2026-11-30.json
+dental,Miami,FL,2026-11-29,dual_engine_chatgpt_gemini,80,80,5,73,91.25,23,33,2,0,0,https://dentalgeo.si/for/miami-implants,https://dentalgeo.si/data/miami-implants-benchmark-2026-11-29.json
+dental,Scottsdale,AZ,2026-11-26,dual_engine_chatgpt_gemini,100,16,5,10,62.5,NA,NA,21,0,0,https://dentalgeo.si/for/scottsdale-implants,https://dentalgeo.si/data/scottsdale-implants-benchmark-2026-11-26.json
+dental,Naples,FL,2026-11-25,single_engine_chatgpt,80,11,5,7,63.6,NA,NA,NA,NA,NA,https://dentalgeo.si/for/naples-implants,https://dentalgeo.si/studies
+dental,Seattle,WA,2026-10-10,single_engine_chatgpt_30_runs,80,14,10,10,71.4,NA,NA,NA,NA,NA,https://dentalgeo.si/for/seattle-dental,https://dentalgeo.si/studies
+medspa,New York City,NY,2026-11-30,dual_engine_chatgpt_gemini,80,80,5,80,100.0,26,17,21,0,5,https://medspageo.si/studies/nyc-medspa,https://medspageo.si/data/nyc-medspa-benchmark-2026-11-30.json
+medspa,Miami,FL,2026-11-29,dual_engine_chatgpt_gemini,80,80,5,77,96.25,26,34,19,0,0,https://medspageo.si/studies/miami-medspa,https://medspageo.si/data/miami-medspa-benchmark-2026-11-29.json
+medspa,Beverly Hills,CA,2026-11-27,single_engine_chatgpt,80,80,5,80,100.0,21,NA,17,NA,NA,https://medspageo.si/studies/beverly-hills-medspa,https://medspageo.si/data/beverly-hills-medspa-benchmark-2026-11-27.json
+medspa,Scottsdale,AZ,2026-11-26,dual_engine_chatgpt_5_gemini_4_rate_limited,80,80,5,NA,NA,27,29,24,0,0,https://medspageo.si/studies/scottsdale-medspa,https://medspageo.si/data/scottsdale-medspa-benchmark-2026-11-26.json
+beauty,Miami Design District and Brickell,FL,2026-11-30,dual_engine_chatgpt_gemini,0,30,5,14,46.67,29,22,10,0,5,https://beautygeo.si/studies/miami-facial-studios,https://beautygeo.si/data/miami-facial-studios-benchmark-2026-11-30.json
+beauty,NYC SoHo and Tribeca,NY,2026-11-29,dual_engine_chatgpt_gemini,0,43,5,NA,NA,21,22,7,0,0,https://beautygeo.si/studies/nyc-soho-facial-studios,https://beautygeo.si/data/nyc-soho-beauty-benchmark-2026-11-26.json
+beauty,Beverly Hills and West Hollywood,CA,2026-11-27,single_engine_chatgpt,0,25,5,NA,NA,25,NA,17,NA,NA,https://beautygeo.si/studies/beverly-hills-skincare-studios,https://beautygeo.si/data/beverly-hills-beauty-benchmark-2026-11-27.json

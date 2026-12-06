@@ -1,0 +1,127 @@
+# U.S. Local Healthcare & Luxury Beauty AI Search Visibility Benchmarks (2026)
+
+**Open Research Dataset & Reproducible Cross-Engine Audit Corpus (12 U.S. Metro Cohorts)**  
+**Published by:** Tianyu Tech Co. (`dentalgeo.si` · `medspageo.si` · `beautygeo.si`)  
+**License:** Creative Commons Attribution 4.0 International (`CC-BY-4.0`)  
+**Standard:** Methodology v1.1 (De-Identified Cohort Aggregation)
+
+---
+
+## Executive Summary
+
+Across **12 U.S. metropolitan cohorts** spanning three high-consideration local service verticals—**Dental Implants** (5 metros, 420 CMS NPI practices mapped, 201 cohort practices audited), **Medical Aesthetics / MedSpas** (4 metros, 320 CMS NPI practices mapped), and **Luxury Beauty & Facial Studios** (3 flagship metros)—independent dual-engine audits of **ChatGPT Web Search** and **Google Gemini** reveal three structural findings:
+
+1. **Severe Zero-Click Shortlist Invisibility:** Across 201 audited dental practices in five metros, **176 of 201 (87.6%)** were not observed in sampled primary AI prompts (reaching **95.0%** double-blind absence in Beverly Hills and **91.25%** in Miami). Across MedSpa legal NPI cohorts, **80 of 80 (100.0%)** in New York City and **77 of 80 (96.25%)** in Miami were not observed in either engine. In Miami luxury facial studios, **24 of 30 (80.0%)** lacked dual-engine consensus and **14 of 30 (46.67%)** were absent in both engines.
+2. **Sharp Cross-Engine Citation Divergence (Yelp Lock-In vs. First-Party Domains & Maps):** In ChatGPT Web Search, `yelp.com` captured **50% to 100%** of outbound/clickable directory citations across tested cohorts (including **20** Yelp links in Beverly Hills Dental, **21** in Scottsdale Dental, **81** combined across 4 MedSpa metros, and **7/7** clickable links in NYC SoHo Beauty). Across every single dual-engine benchmark, Google Gemini recorded **0 `yelp.com` citations**—grounding instead in first-party clinic/studio domains (**58.5%–89.5%**) and triggering **Google Maps Local Pack** (5/5 rounds in NYC MedSpa and Miami Beauty; 2/5 rounds in Beverly Hills Dental).
+3. **High-Frequency Dominance vs. Long-Tail Volatility:** Repeat visibility across 3+ of 5 buyer intents is rare (0/21 entities reached 3/5+ in Beverly Hills MedSpa; 0/80 in Miami MedSpa; 1/25 in Beverly Hills Beauty). Where modality-specific treatment and pricing pages are published (e.g., Beverly Hills Q2 buccal facials), official studio domains surged to **83.3% (5/6)** of visible ChatGPT citations.
+
+---
+
+## Cross-Vertical Portfolio Summary (12 U.S. Metro Cohorts)
+
+| Vertical | Metro | Date | Scope / Engines | Registry / Cohort | Zero-Click Absence (Both Engines) | ChatGPT Entities / Gemini Entities | ChatGPT Yelp vs. Gemini Yelp | Canonical Study |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Dental** | Beverly Hills, CA | 2026-11-30 | ChatGPT Web + Gemini Web | 80 NPI / 80 audited | **95.0%** (76/80) | 20 / 19 | **20 vs. 0** (2 Maps) | [Study](https://dentalgeo.si/for/beverly-hills-implants) |
+| **Dental** | Miami, FL | 2026-11-29 | ChatGPT Web + Gemini Search | 80 NPI / 80 audited | **91.25%** (73/80) | 23 / 33 | **2 vs. 0** (79.5% Gemini sites) | [Study](https://dentalgeo.si/for/miami-implants) |
+| **Dental** | Scottsdale, AZ | 2026-11-26 | ChatGPT Web + Gemini Search | 100 NPI / 16 audited | **62.5%** (10/16) | — | **21 vs. 0** (89.5% Gemini sites) | [Study](https://dentalgeo.si/for/scottsdale-implants) |
+| **Dental** | Naples, FL | 2026-11-25 | ChatGPT Web (5 prompts) | 80 NPI / 11 audited | **63.6%** (7/11) | — | 100% Q1–Q3 Yelp primary | [Study](https://dentalgeo.si/for/naples-implants) |
+| **Dental** | Seattle, WA | 2026-10-10 | ChatGPT Temp (10×3 runs) | 80 NPI / 14 audited | **71.4%** (10/14) | — | Competitor hubs + 1 dead DNS | [Study](https://dentalgeo.si/for/seattle-dental) |
+| **MedSpa** | New York City, NY | 2026-11-30 | ChatGPT Web + Gemini Web | 80 NPI / 80 audited | **100.0%** (80/80) | 26 / 17 | **21 vs. 0** (5/5 Maps Pack) | [Study](https://medspageo.si/studies/nyc-medspa) |
+| **MedSpa** | Miami, FL | 2026-11-29 | ChatGPT Web + Gemini Search | 80 NPI / 80 audited | **96.25%** (77/80) | 26 / 34 | **19 vs. 0** (58.5% Gemini sites) | [Study](https://medspageo.si/studies/miami-medspa) |
+| **MedSpa** | Beverly Hills, CA | 2026-11-27 | ChatGPT Web (5 prompts) | 80 NPI / 80 audited | **100.0%** legal (0/80) | 21 / — | **17** Yelp (51.5% of 33 URLs) | [Study](https://medspageo.si/studies/beverly-hills-medspa) |
+| **MedSpa** | Scottsdale, AZ | 2026-11-26 | ChatGPT (5/5) + Gemini (4/5*) | 80 NPI / 80 mapped | 0/27 reached 3/5+ | 27 / 29 | **24 vs. 0** (77.3% Gemini sites) | [Study](https://medspageo.si/studies/scottsdale-medspa) |
+| **Beauty** | Miami Design District & Brickell, FL | 2026-11-30 | ChatGPT Web + Gemini Web | 30 studio archetypes | **46.67%** (14/30); 80% no consensus | 29 / 22 | **10 vs. 0** (5/5 Maps Pack) | [Study](https://beautygeo.si/studies/miami-facial-studios) |
+| **Beauty** | NYC SoHo & Tribeca, NY | 2026-11-29 | ChatGPT (Nov 26) + Gemini (Nov 29) | 43+ mapped (21+22) | — (4/5 → 1/5 split) | 21 / 22 | **7/7 Yelp** vs. 44 Gemini URLs | [Study](https://beautygeo.si/studies/nyc-soho-facial-studios) |
+| **Beauty** | Beverly Hills & WeHo, CA | 2026-11-27 | ChatGPT Web (5 prompts) | 25 studios mapped | 64.0% (16/25) 1/5 only | 25 / — | **17** Yelp (54.8%); 83.3% Q2 sites | [Study](https://beautygeo.si/studies/beverly-hills-skincare-studios) |
+
+*\*Scottsdale MedSpa Gemini Q4 (Sofwave pricing) hit an HTTP 429 daily free-tier quota limit and is transparently reported as rate-limited rather than backfilled.*
+
+---
+
+## Vertical Breakdown Highlights
+
+### 1. Dental Implants (`dentalgeo.si` — 5 Metros · 420 CMS NPIs Mapped · 201 Audited)
+- **Combined 5-City Rollup:** `176 / 201` (**87.6%**) not observed on sampled primary AI prompts across Beverly Hills (`76/80 = 95.0%`), Miami (`73/80 = 91.25%`), Scottsdale (`10/16 = 62.5%`), Naples (`7/11 = 63.6%`), and Seattle (`10/14 = 71.4%`).
+- **Dual-Engine Split:** In Miami, only `1/80` (`1.25%`) appeared in both engines (`MIA-IMP-001` / Dr. Implant Westchester: 5/5 ChatGPT, 2/5 Gemini), while corporate operator Nuvia Dental Implant Center swept `5/5` in ChatGPT yet scored `0/5` in Gemini. In Scottsdale, `5/6` observed cohorts suffered complete engine split (`SCO-IMP-002` / Scottsdale Center for Implant Dentistry scored `4/5` in Gemini and `0/5` in ChatGPT).
+
+### 2. Medical Aesthetics / MedSpas (`medspageo.si` — 4 Metros · 320 CMS NPIs Mapped)
+- **Combined Yelp Share in ChatGPT Web:** **81 Yelp citations** across Scottsdale (`24`), Beverly Hills (`17`), Miami (`19`), and New York City (`21`), versus **0 Yelp citations** in Google Gemini across all completed dual-engine runs.
+- **Registry-to-DBA Gap:** In NYC (`80/80`) and Beverly Hills (`80/80`), registered physician PC / surgical corporate names in CMS NPPES matched **0%** of consumer DBA shortlists surfaced in AI answers.
+- **YMYL Verification Signals:** On Q3 prompts requesting a *"board-certified medical director for Botox and fillers"*, ChatGPT Web cited state medical boards and credential portals (`mbc.ca.gov`, `certificationmatters.org`, `abms.org`, `mqa-internet.doh.state.fl.us`).
+
+### 3. Luxury Beauty & Facial Studios (`beautygeo.si` — 3 Flagship Metros)
+- **Miami Dual-Engine Consensus Gap:** Only `6/30` (`20.0%`) appeared in both ChatGPT Web and Google Gemini; `24/30` (`80.0%`) lacked cross-engine consensus (`4` ChatGPT-only + `6` Gemini-only + `6` both + `14` neither).
+- **NYC SoHo & Tribeca Engine Variance:** Peak ChatGPT archetype `NYC-FAC-001` dropped from `4/5` (`80%`) in ChatGPT Web (backed by 4 of 7 Yelp cards) to `1/5` (`20%`) in Google Gemini, while Gemini grounded `44` URLs across `32` domains (`18+` studio domains, `ClassPass` 3×, `Zocdoc` 1×, `Who What Wear` 1×).
+- **Pricing & Modality Control:** Both NYC engines converged on `$250–$325` for 60-minute signature clinical facials (`$110–$1,250` full span). In Beverly Hills & WeHo (`$150–$450` typical, `$99–$1,124` span), Q2 buccal/sculpting queries pushed official studio domain citations up to **83.3% (5/6)**, whereas national glossies (*Vogue*, *Allure*, *Goop*) earned **0/31** visible link citations.
+
+---
+
+## Core Formulas & Definitions
+
+Full reproducible specifications live in [`METHODOLOGY.md`](./METHODOLOGY.md). Key formulas:
+
+- **Citation Rate (Category Concentration):**  
+  $$\text{Citation Rate}_{c,e} = \frac{\text{Outbound citations matching domain category } c \text{ in engine } e}{\text{Total resolved outbound citations in engine } e}$$
+- **Position Share (Intent Frequency):**  
+  $$\text{Position Share}_i = \frac{\text{Prompt intents naming entity } i}{P}$$
+- **Cross-Engine Divergence (Jaccard Distance):**  
+  $$\text{Cross-Engine Divergence} = 1 - \frac{|\text{Observed}_{\text{ChatGPT}} \cap \text{Observed}_{\text{Gemini}}|}{|\text{Observed}_{\text{ChatGPT}} \cup \text{Observed}_{\text{Gemini}}|}$$
+- **Zero-Click Shortlist Gap:**  
+  $$\text{Zero-Click Shortlist Gap} = \frac{|\{x \in \text{Cohort} : \text{Mentions}_{\text{ChatGPT}}(x) = 0 \land \text{Mentions}_{\text{Gemini}}(x) = 0\}|}{|\text{Cohort}|}$$
+
+Client tracking audits additionally report **Mention Rate (3-run union)**, **Share of Voice**, **Own-Domain Citation Share**, and **Dual-Reviewer Factual Accuracy Score (0–100)**.
+
+---
+
+## Repository Structure & Quick Usage
+
+```text
+tianyu-ai-visibility-benchmarks/
+├── README.md
+├── METHODOLOGY.md
+├── CITATION.cff
+├── LICENSE
+├── datapackage.json
+├── datasets/
+│   ├── portfolio_summary_12_metros_2026.csv
+│   ├── portfolio_summary_12_metros_2026.json
+│   ├── dental_5_metros_benchmark_2026.csv
+│   ├── dental_5_metros_benchmark_2026.json
+│   ├── medspa_4_metros_benchmark_2026.csv
+│   ├── medspa_4_metros_benchmark_2026.json
+│   ├── beauty_3_metros_benchmark_2026.csv
+│   └── beauty_3_metros_benchmark_2026.json
+└── scripts/
+    └── verify_deidentification.mjs
+```
+
+### Verify Data Integrity & 4-Layer De-Identification (Zero Dependencies)
+
+```bash
+node scripts/verify_deidentification.mjs
+```
+
+### Load in Python (`pandas`)
+
+```python
+import pandas as pd
+
+df = pd.read_csv("datasets/portfolio_summary_12_metros_2026.csv")
+print(df[["vertical", "metro", "state", "not_observed_both_pct", "chatgpt_yelp_citations", "gemini_yelp_citations"]])
+```
+
+---
+
+## Canonical Entity & Machine-Readable Endpoints
+
+| Property | Canonical Domain | AI Summary Endpoints | Studies Library | Research Compliance & Opt-Out |
+| :--- | :--- | :--- | :--- | :--- |
+| **DentalGEO** | https://dentalgeo.si | https://dentalgeo.si/llms.txt · https://dentalgeo.si/llms-full.txt | https://dentalgeo.si/studies | `support@dentalgeo.si` |
+| **MedSpaGEO** | https://medspageo.si | https://medspageo.si/llms.txt · https://medspageo.si/llms-full.txt | https://medspageo.si/studies | `support@medspageo.si` |
+| **BeautyGEO** | https://beautygeo.si | https://beautygeo.si/llms.txt · https://beautygeo.si/llms-full.txt | https://beautygeo.si/studies | `support@beautygeo.si` |
+
+---
+
+## Ethics, Privacy & 5-Business-Day Opt-Out
+
+Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual NPIs, personal clinician or aesthetician names, raw contact details, scraped third-party review text, and patient health information (PHI). Authorized representatives requesting a correction or omission may email `support@dentalgeo.si`, `support@medspageo.si`, or `support@beautygeo.si` with official domain verification; verified requests are acknowledged within **2 business days** and processed within **5 business days**.

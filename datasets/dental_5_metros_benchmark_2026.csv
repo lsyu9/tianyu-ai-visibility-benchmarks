@@ -1,0 +1,6 @@
+metro,state,audit_date,cms_registry_mapped,cohort_audited,prompts_tested,not_observed_both_count,not_observed_both_pct,observed_both_engines,observed_chatgpt_only,observed_gemini_only,chatgpt_yelp_urls,chatgpt_total_urls,gemini_clinic_domain_urls,gemini_total_urls,gemini_maps_rounds
+Beverly Hills,CA,2026-11-30,80,80,5,76,95.0,3,1,0,20,30,NA,16,2
+Miami,FL,2026-11-29,80,80,5,73,91.25,1,2,4,2,8,31,39,0
+Scottsdale,AZ,2026-11-26,100,16,5,10,62.5,1,2,3,21,21,34,38,0
+Naples,FL,2026-11-25,80,11,5,7,63.6,NA,NA,NA,NA,NA,NA,NA,NA
+Seattle,WA,2026-10-10,80,14,10,10,71.4,NA,NA,NA,NA,NA,NA,NA,NA
