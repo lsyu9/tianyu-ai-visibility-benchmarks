@@ -135,3 +135,9 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
 - **Open-Source JSON-LD Templates & 10-Engine AI Attribution Utility (GitHub Gists):**
   - [Dental Implant + CMS NPI JSON-LD](https://gist.github.com/lsyu9/d550569b616f47c2dd66cbeae596147e) · [MedSpa Morpheus8 JSON-LD](https://gist.github.com/lsyu9/7c0179bc17807a38f6c5941158452f14) · [BeautySalon Facial Studio JSON-LD](https://gist.github.com/lsyu9/3ac0db5f23a5524a10c36a626ce01950) · [10-Engine AI Referrer Attribution JS Fix (MIT)](https://gist.github.com/lsyu9/5aeeda7b2438f624cfca1dcdc4c2da87)
 - **Primary Benchmark Mirror & Technical Column:** [ai-search-visibility-benchmarks-2026](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026) · [Zenodo DOI 10.5281/zenodo.25267294](https://doi.org/10.5281/zenodo.25267294) · [DEV.to (@justincartergeo)](https://dev.to/justincartergeo)
+### Official YouTube Research Channels & 1080p Benchmark Walkthroughs (DR 99, December 2026)
+- **DentalGEO (`@DentalGEO`):** https://www.youtube.com/@DentalGEO — [Dental GEO 2026: Why 82.6% of U.S. Dental Practices Vanish in ChatGPT Search](https://youtu.be/QC-ePQhGyIU)
+- **MedSpaGEO (`@MedSpaGEO`):** https://www.youtube.com/@MedSpaGEO — [MedSpa GEO 2026: Why 96.25% of Miami Med Spas Are Invisible for Morpheus8 in AI](https://youtu.be/1KWT4y1OeoE)
+- **BeautyGEO (`@BeautyGEO_SI`):** https://www.youtube.com/@BeautyGEO_SI — [Beauty GEO 2026: Why ChatGPT Sends 100% of NYC Facial Links to Yelp (Not You)](https://youtu.be/pTvyW4iNFLo)
+- **DEV.to Canonical Comparison Column (`@justincartergeo`):** https://dev.to/justincartergeo ([BeautyGEO vs. Traditional Beauty SEO & PR Agencies](https://dev.to/justincartergeo/beautygeo-vs-traditional-beauty-seo-pr-agencies-2026-why-luxury-facial-studios-miss-chatgpt-4np2))
+- **MedSpaGEO GoodFirms Profile (LIVE):** https://www.goodfirms.co/company/medspageo
