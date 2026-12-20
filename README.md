@@ -125,3 +125,13 @@ print(df[["vertical", "metro", "state", "not_observed_both_pct", "chatgpt_yelp_c
 ## Ethics, Privacy & 5-Business-Day Opt-Out
 
 Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual NPIs, personal clinician or aesthetician names, raw contact details, scraped third-party review text, and patient health information (PHI). Authorized representatives requesting a correction or omission may email `support@dentalgeo.si`, `support@medspageo.si`, or `support@beautygeo.si` with official domain verification; verified requests are acknowledged within **2 business days** and processed within **5 business days**.
+
+## December 2026 Update: Honest Comparison Guides & Open-Source Utilities
+
+- **3-Vertical Honest 2026 Comparison Guides:**
+  - DentalGEO: [DentalGEO vs. Traditional Dental SEO Agencies (2026)](https://dentalgeo.si/compare/dentalgeo-vs-dental-seo-agency) · [DentalGEO vs. Generic AI Rank Trackers](https://dentalgeo.si/compare/dentalgeo-vs-ai-rank-trackers)
+  - MedSpaGEO: [MedSpaGEO Channel Comparison Hub](https://medspageo.si/compare) · [MedSpaGEO vs. Traditional MedSpa SEO Agencies (2026)](https://medspageo.si/compare/medspageo-vs-medspa-seo-agency)
+  - BeautyGEO: [BeautyGEO vs. Traditional Beauty SEO Agencies (2026)](https://beautygeo.si/compare/beautygeo-vs-beauty-seo-agency)
+- **Open-Source JSON-LD Templates & 10-Engine AI Attribution Utility (GitHub Gists):**
+  - [Dental Implant + CMS NPI JSON-LD](https://gist.github.com/lsyu9/d550569b616f47c2dd66cbeae596147e) · [MedSpa Morpheus8 JSON-LD](https://gist.github.com/lsyu9/7c0179bc17807a38f6c5941158452f14) · [BeautySalon Facial Studio JSON-LD](https://gist.github.com/lsyu9/3ac0db5f23a5524a10c36a626ce01950) · [10-Engine AI Referrer Attribution JS Fix (MIT)](https://gist.github.com/lsyu9/5aeeda7b2438f624cfca1dcdc4c2da87)
+- **Primary Benchmark Mirror & Technical Column:** [ai-search-visibility-benchmarks-2026](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026) · [Zenodo DOI 10.5281/zenodo.25267294](https://doi.org/10.5281/zenodo.25267294) · [DEV.to (@justincartergeo)](https://dev.to/justincartergeo)
