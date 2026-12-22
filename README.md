@@ -156,3 +156,8 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
   - `@BeautyGEO_SI`: https://www.youtube.com/shorts/C537--RjZIM
 - **Expanded Honest Comparison Hubs:** [MedSpaGEO vs. AI Rank Trackers](https://medspageo.si/compare/medspageo-vs-ai-rank-trackers) · [BeautyGEO vs. AI Rank Trackers](https://beautygeo.si/compare/beautygeo-vs-ai-rank-trackers)
 - **DEV.to #13 (Breaking ChatGPT's 100% Yelp Citation Lock for Luxury Facial Studios):** https://dev.to/justincartergeo/breaking-chatgpts-100-yelp-citation-lock-for-luxury-facial-studios-structured-beautysalon-3dag
+
+### Wave N Updates (2026-12-22 — T-43h Pre-Launch)
+- **Public GitHub Gist #9 (Local Healthcare & Luxury Skincare `/llms.txt` + `/llms-full.txt` Production Blueprint, CC-BY-4.0):** https://gist.github.com/lsyu9/3402360b2513cdb17698af6e57fea976
+- **Live `/tools` Video & Diagnostic Hubs (Zero-CLS `VideoObject` + Compare Bridges):** [DentalGEO Tools](https://dentalgeo.si/tools) · [MedSpaGEO Tools (Dec 24 PH Launch)](https://medspageo.si/tools) · [BeautyGEO Tools (Dec 31 PH Launch)](https://beautygeo.si/tools)
+- **DEV.to #14 (Why BrightLocal, Yext, and Yelp Ads Don't Fix ChatGPT Citations for Local Clinics):** https://dev.to/justincartergeo/why-brightlocal-yext-and-yelp-ads-dont-fix-chatgpt-citations-for-local-clinics-and-how-to-4776
