@@ -148,3 +148,11 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
 - **DEV.to #11 (Zero-CLS VideoObject + Organization Entity Disambiguation JSON-LD Blueprint):** https://dev.to/justincartergeo/how-to-ship-zero-cls-videoobject-organization-entity-disambiguation-json-ld-for-local-ai-search-adh
 - **DEV.to #12 (Physician Medical Director NPI Schema & Zero-CLS Video Facades for Med Spas):** https://dev.to/justincartergeo/physician-medical-director-npi-schema-zero-cls-video-facades-engineering-local-ai-citations-for-257l
 - **Live Zero-CLS Study Video Walkthrough Facades:** [MedSpaGEO Miami Study (1280x720 Click-to-Play)](https://medspageo.si/studies/miami-medspa) · [BeautyGEO NYC SoHo Study (1280x720 Click-to-Play)](https://beautygeo.si/studies/nyc-soho-facial-studios)
+
+### Wave M Updates (2026-12-22 — T-48h Pre-Launch)
+- **YouTube Vertical Shorts (DR 99 · 3/3 LIVE):**
+  - `@DentalGEO`: https://www.youtube.com/shorts/jCVlEWiD8To
+  - `@MedSpaGEO`: https://www.youtube.com/shorts/QSmq99vLC6w
+  - `@BeautyGEO_SI`: https://www.youtube.com/shorts/C537--RjZIM
+- **Expanded Honest Comparison Hubs:** [MedSpaGEO vs. AI Rank Trackers](https://medspageo.si/compare/medspageo-vs-ai-rank-trackers) · [BeautyGEO vs. AI Rank Trackers](https://beautygeo.si/compare/beautygeo-vs-ai-rank-trackers)
+- **DEV.to #13 (Breaking ChatGPT's 100% Yelp Citation Lock for Luxury Facial Studios):** https://dev.to/justincartergeo/breaking-chatgpts-100-yelp-citation-lock-for-luxury-facial-studios-structured-beautysalon-3dag
