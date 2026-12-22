@@ -161,3 +161,10 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
 - **Public GitHub Gist #9 (Local Healthcare & Luxury Skincare `/llms.txt` + `/llms-full.txt` Production Blueprint, CC-BY-4.0):** https://gist.github.com/lsyu9/3402360b2513cdb17698af6e57fea976
 - **Live `/tools` Video & Diagnostic Hubs (Zero-CLS `VideoObject` + Compare Bridges):** [DentalGEO Tools](https://dentalgeo.si/tools) · [MedSpaGEO Tools (Dec 24 PH Launch)](https://medspageo.si/tools) · [BeautyGEO Tools (Dec 31 PH Launch)](https://beautygeo.si/tools)
 - **DEV.to #14 (Why BrightLocal, Yext, and Yelp Ads Don't Fix ChatGPT Citations for Local Clinics):** https://dev.to/justincartergeo/why-brightlocal-yext-and-yelp-ads-dont-fix-chatgpt-citations-for-local-clinics-and-how-to-4776
+
+### Wave O Updates (2026-12-22 — T-42h Pre-Launch)
+- **Live Commercial Comparisons (4 New Pages):**
+  - MedSpaGEO: [vs. BrightLocal](https://medspageo.si/compare/medspageo-vs-brightlocal) · [vs. Yext](https://medspageo.si/compare/medspageo-vs-yext)
+  - BeautyGEO: [vs. Yelp Ads](https://beautygeo.si/compare/beautygeo-vs-yelp-ads) · [vs. BrightLocal](https://beautygeo.si/compare/beautygeo-vs-brightlocal)
+- **Public GitHub Gist #10 (Zero-Overflow Mobile `data-label` Compare Table CSS & `FAQPage` `@graph` Blueprint, CC-BY-4.0):** https://gist.github.com/lsyu9/4f963575f7922c492fc7464279b060a8
+- **DEV.to #15 (Zero-Overflow Responsive Comparison Tables & Honest FAQPage JSON-LD):** https://dev.to/justincartergeo/zero-overflow-responsive-comparison-tables-honest-faqpage-json-ld-for-local-ai-search-2026-1mh9
