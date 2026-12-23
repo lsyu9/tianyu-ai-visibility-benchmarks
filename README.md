@@ -168,3 +168,9 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
   - BeautyGEO: [vs. Yelp Ads](https://beautygeo.si/compare/beautygeo-vs-yelp-ads) · [vs. BrightLocal](https://beautygeo.si/compare/beautygeo-vs-brightlocal)
 - **Public GitHub Gist #10 (Zero-Overflow Mobile `data-label` Compare Table CSS & `FAQPage` `@graph` Blueprint, CC-BY-4.0):** https://gist.github.com/lsyu9/4f963575f7922c492fc7464279b060a8
 - **DEV.to #15 (Zero-Overflow Responsive Comparison Tables & Honest FAQPage JSON-LD):** https://dev.to/justincartergeo/zero-overflow-responsive-comparison-tables-honest-faqpage-json-ld-for-local-ai-search-2026-1mh9
+
+### Wave P Updates (2026-12-23 — T-24h MedSpaGEO PH Launch Eve)
+- **Live Zero-Login 5-Prompt AI Visibility Testers (3-Tool Suites):** [MedSpaGEO Prompt Tester](https://medspageo.si/tools/prompt-tester) · [BeautyGEO Prompt Tester](https://beautygeo.si/tools/prompt-tester)
+- **Public GitHub Gist #11 (Zero-Login 5-Prompt AI Visibility Audit Framework & `WebApplication` JSON-LD Blueprint, CC-BY-4.0):** https://gist.github.com/lsyu9/2a3f282fe70395b9e1a2981e120d80c7
+- **DEV.to #16 (Engineering Zero-Login 5-Prompt AI Visibility Testers & `WebApplication` JSON-LD for Local Clinics):** https://dev.to/justincartergeo/engineering-zero-login-5-prompt-ai-visibility-testers-webapplication-json-ld-for-local-clinics-28b2
+- **Live Marketplace & Directory Listings (Wave P):** [BotPages MedSpaGEO (#1917)](https://botpages.net/l/1917) · [BotPages BeautyGEO (#1918)](https://botpages.net/l/1918) · [BotPages DentalGEO (#1919)](https://botpages.net/l/1919)
