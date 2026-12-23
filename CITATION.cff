@@ -11,8 +11,8 @@ abstract: >-
   Anonymized, cohort-level empirical benchmark dataset evaluating how ChatGPT Web Search and Google Gemini
   recommend and cite local providers across 12 U.S. metropolitan cohorts in three verticals: Dental Implants
   (5 metros, 420 CMS NPI practices mapped, 201 audited), Medical Aesthetics / MedSpas (4 metros, 320 CMS NPI
-  practices mapped), and Luxury Beauty & Facial Studios (3 metros, including 30 Miami archetypes and 43+ NYC
-  SoHo/Tribeca + 25 Beverly Hills/WeHo studios). Captures cross-engine divergence, directory lock-in (Yelp vs.
+  practices mapped), and Luxury Beauty & Facial Studios (30 Miami archetypes, 25 Beverly Hills/WeHo studios,
+  and overlapping NYC SoHo/Tribeca lists of 21 ChatGPT entities and 22 Gemini practices). Captures cross-engine divergence, directory lock-in (Yelp vs.
   first-party domains and Google Maps Local Pack), and zero-click shortlist invisibility.
 authors:
   - name: "Tianyu Tech Co."

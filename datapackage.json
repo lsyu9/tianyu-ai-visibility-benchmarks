@@ -43,6 +43,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
+        "missingValues": ["", "NA"],
         "fields": [
           { "name": "vertical", "type": "string", "description": "Vertical identifier (dental, medspa, beauty)" },
           { "name": "metro", "type": "string", "description": "U.S. metropolitan market" },
@@ -50,7 +51,7 @@
           { "name": "audit_date", "type": "date", "description": "ISO-8601 observation date" },
           { "name": "engines_scope", "type": "string", "description": "AI engines evaluated" },
           { "name": "cms_npi_mapped", "type": "integer", "description": "CMS NPI practices indexed (0 for non-CMS beauty vertical)" },
-          { "name": "cohort_evaluated", "type": "integer", "description": "Number of practices or studio archetypes evaluated" },
+          { "name": "cohort_evaluated", "type": "integer", "description": "Number of practices or studio archetypes evaluated. NA indicates an unknown combined count for overlapping SoHo and Tribeca lists." },
           { "name": "prompts_tested", "type": "integer", "description": "Buyer prompts tested per engine" },
           { "name": "not_observed_both_count", "type": "string", "description": "Cohort entities absent in both engines (or NA)" },
           { "name": "not_observed_both_pct", "type": "string", "description": "Zero-click shortlist gap percentage (or NA)" },

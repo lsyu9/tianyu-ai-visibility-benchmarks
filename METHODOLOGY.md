@@ -30,7 +30,7 @@ For DentalGEO (5 metros, 420 indexed practices) and MedSpaGEO (4 metros, 320 ind
 - Specialty/entity-type distributions (Type 2 Organization vs. Type 1 Individual, Plastic Surgery, Facial Plastic ENT, Dermatology, Periodontics, Prosthodontics) are preserved at the aggregate level.
 
 ### 2.2 Market Archetype Cohorts (Luxury Beauty)
-For BeautyGEO (Miami Design District/Brickell/Coral Gables, NYC SoHo/Tribeca, Beverly Hills/West Hollywood), where studios are non-CMS entities, cohorts are built from local business registries and categorized into de-identified studio archetypes (e.g., `MIA-FAC-001`..`MIA-FAC-030`, `NYC-FAC-001`..`NYC-FAC-032`, `LA-SKN-001`..`LA-SKN-025`).
+The Miami study followed 30 beauty studio archetypes. The Beverly Hills and West Hollywood study counted 25 distinct studios in ChatGPT answers. For [SoHo and Tribeca](https://beautygeo.si/data/nyc-soho-beauty-benchmark-2026-11-26.json), we grouped 25 names from five ChatGPT Web answers into 21 studios or brands. Gemini named 22 practices across five answers. Some studios appear on both lists, and the public records do not support a count of distinct studios across both engines. We mark this count as missing in the summary tables. The NYC ChatGPT link count covers Q1, Q2, Q3 and Q5. Q4 asked about pricing. All seven clickable cards linked to Yelp.
 
 ---
 

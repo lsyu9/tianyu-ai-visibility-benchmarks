@@ -246,7 +246,7 @@
       "auditDate": "2026-11-29",
       "enginesScope": "ChatGPT Web Search (Nov 26) + Google Gemini (Nov 29)",
       "cmsNpiMapped": 0,
-      "cohortEvaluated": 43,
+      "cohortEvaluated": null,
       "promptsTested": 5,
       "notObservedBothCount": null,
       "notObservedBothPct": null,
@@ -257,7 +257,7 @@
       "chatgptYelpCitations": 7,
       "geminiYelpCitations": 0,
       "geminiMapsRounds": 0,
-      "note": "21 normalized ChatGPT entities + 22 unique Gemini practices (43+ surfaced); 7/7 clickable ChatGPT links in Q1-Q3 & Q5 went to yelp.com vs. 44 grounded Gemini URLs across 32 domains.",
+      "note": "We grouped 25 ChatGPT names into 21 entities. Gemini named 22 practices. The lists overlap. All 7 clickable ChatGPT cards in Q1-Q3 and Q5 linked to Yelp. Across five prompts Gemini cited 44 URLs from 32 domains.",
       "studyUrl": "https://beautygeo.si/studies/nyc-soho-facial-studios",
       "sourceDatasetUrl": "https://beautygeo.si/data/nyc-soho-beauty-benchmark-2026-11-26.json"
     },
