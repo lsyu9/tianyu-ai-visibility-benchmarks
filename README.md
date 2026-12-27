@@ -205,3 +205,7 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
 - **BeautyGEO High-Intent Guides (59-URL Live Sitemap · Ahead of Dec 31 Product Hunt Launch):** [How to Rank Skincare Brand Products in ChatGPT](https://beautygeo.si/insights/how-to-rank-skincare-brand-products-in-chatgpt) · [Fresha vs Vagaro vs ClassPass for Direct Bookings in AI Search](https://beautygeo.si/insights/fresha-vs-vagaro-vs-classpass-direct-bookings-ai-search)
 - **Public GitHub Gist #14 (Dentist + All-on-4 `MedicalProcedure` + `ReserveAction` + CMS NPI Blueprint, CC BY 4.0):** https://gist.github.com/lsyu9/61450986d847b30aabd1795ccbffee03
 - **DEV.to #19 (Why Podium, Birdeye, Weave, NexHealth & BrightLocal Don't Fix ChatGPT Implant Citations):** https://dev.to/justincartergeo/why-podium-birdeye-weave-nexhealth-brightlocal-dont-fix-chatgpt-implant-citations-dentist--2hhi
+
+
+### DentalGEO Wave D6 — 80-URL Flagship Milestone (Three-Site Total: 193 Live URLs · 2026-12-27)
+- **DentalGEO Flagship Playbooks (80-URL Live Sitemap · 44 Published Guides):** [Best Dental GEO Tools & Empirical Benchmarks (2026)](https://dentalgeo.si/insights/best-dental-geo-tools-and-benchmarks-2026) · [All-on-4 Dental Implants ChatGPT Marketing Strategy (2026)](https://dentalgeo.si/insights/all-on-4-dental-implants-chatgpt-marketing-strategy-2026) · [Dentrix, Open Dental & Eaglesoft PMS AI Search Visibility Architecture](https://dentalgeo.si/insights/dental-pms-dentrix-open-dental-eaglesoft-ai-search-visibility)
