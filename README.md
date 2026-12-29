@@ -223,3 +223,18 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
 - **MedSpaGEO Wave V 60-URL Milestone Guides (60-URL Live Sitemap · 25 Published Guides):** [HydraFacial & Microneedling ChatGPT AI Visibility Guide (2026)](https://medspageo.si/insights/hydrafacial-and-microneedling-chatgpt-ai-visibility-guide-2026) · [Laser Hair Removal & IPL Photofacial AI Search Visibility (2026)](https://medspageo.si/insights/laser-hair-removal-and-ipl-photofacial-ai-search-visibility-2026) · [Med Spa Memberships & Patient Retention AI Search Economics (2026)](https://medspageo.si/insights/med-spa-memberships-and-patient-retention-ai-search-economics-2026)
 - **Public GitHub Gist #16 (Luxury Beauty `OfferCatalog` & Med Spa EMR-to-AI Zero-PHI Schema Blueprint, CC BY 4.0):** https://gist.github.com/lsyu9/f489e2d5f393eb0a9517559608b1c42a
 - **DEV.to #21 (Why Luxury Facial Studios & Skincare Brands Lose ChatGPT Clicks to Yelp — Ahead of Dec 31 BeautyGEO PH Launch):** https://dev.to/justincartergeo/why-luxury-facial-studios-skincare-brands-lose-chatgpt-clicks-to-yelp-beautysalon-offercatalog--2c9j
+
+### Wave W Expansion — 212-URL Three-Brand Milestone & Daily YouTube Evidence Drop (2026-12-29)
+- **DentalGEO Wave D8 (50-Guide / 86-URL Milestone · `dentalgeo.si`)**:
+  - [How to Rank a Dentist in ChatGPT: 15-Prompt Audit Template (2026)](https://dentalgeo.si/insights/how-to-rank-dentist-in-chatgpt-15-prompt-audit-template-2026)
+  - [Schema Markup for Dental Implants USA: JSON-LD Field Guide (2026)](https://dentalgeo.si/insights/schema-markup-for-dental-implants-usa-json-ld-field-guide-2026)
+  - [Full-Mouth Reconstruction & Prosthodontist AI Search Visibility (2026)](https://dentalgeo.si/insights/full-mouth-reconstruction-and-prosthodontist-ai-search-visibility-2026)
+- **BeautyGEO Wave W (66-URL Pre-Dec 31 Product Hunt Milestone · `beautygeo.si`)**:
+  - [Luxury Hair Extensions & Balayage Salons ChatGPT Visibility (2026)](https://beautygeo.si/insights/luxury-hair-extensions-and-balayage-salons-chatgpt-visibility-2026)
+  - [Clean Beauty Retinol & Peptide Serums ChatGPT Recommendations (2026)](https://beautygeo.si/insights/clean-beauty-retinol-and-peptide-serums-chatgpt-recommendations-2026)
+  - [Lymphatic Drainage & LED Sculpting Facials AI Search Guide (2026)](https://beautygeo.si/insights/lymphatic-drainage-and-led-sculpting-facials-ai-search-guide-2026)
+- **New Open Blueprints, Engineering Deep-Dive & YouTube Evidence (DR 85–99)**:
+  - [Public GitHub Gist #17 — Multi-Specialty Cosmetic/Ortho/Laser JSON-LD Blueprint (CC BY 4.0)](https://gist.github.com/lsyu9/76dc515d1ded9d98be2c76fbecdf7623)
+  - [DEV.to #22 — Engineering ChatGPT Citations for Invisalign, Porcelain Veneers, Emergency Dentistry & Medical Aesthetics (2026)](https://dev.to/justincartergeo/engineering-chatgpt-citations-for-invisalign-porcelain-veneers-emergency-dentistry-medical-gd4)
+  - [YouTube Evidence Video (`@BeautyGEO_SI`) — Fresha vs. Vagaro vs. ClassPass: Why Luxury Facial Studios Lose ChatGPT Bookings (2026)](https://youtu.be/8nrqXclFZi4)
+  - [YouTube Short (`@BeautyGEO_SI`) — 7/7 NYC ChatGPT Cards to Yelp & Zero-Commission Stack](https://youtube.com/shorts/ZyYZO2Jsnmg)
