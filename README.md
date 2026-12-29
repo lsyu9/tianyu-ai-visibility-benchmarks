@@ -246,3 +246,12 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
 - **Engineering Blueprints & Technical Column (DR 85–96)**:
   - [Public GitHub Gist #18 — Production `/llms.txt` Top-25-Line Architecture & `VideoObject` Evidence Blueprint (CC BY 4.0)](https://gist.github.com/lsyu9/e13f3f6d0679f8a38e3d632d8ff9124a)
   - [DEV.to #23 — Engineering `/llms.txt` Top-25-Line Headers & Audio-Timed `VideoObject` Evidence for Local AI Search (2026)](https://dev.to/justincartergeo/engineering-llmstxt-top-25-line-headers-audio-timed-videoobject-evidence-for-local-ai-search-39hb)
+### Wave X1 Free-Tool Matrix Live — 215-URL Milestone & Cohort Reconciliation (2026-12-30)
+- **Three New Client-Side Zero-Login Browser Tools ($0 · No Login · Zero PHI)**:
+  - **DentalGEO (`dentalgeo.si` · 87 URLs)**: [Free Dental `/llms.txt` Generator](https://dentalgeo.si/tools/llms-txt-generator)
+  - **MedSpaGEO (`medspageo.si` · 61 URLs)**: [Free Med Spa `/llms.txt` Generator](https://medspageo.si/tools/llms-txt-generator)
+  - **BeautyGEO (`beautygeo.si` · 67 URLs · Pre-Dec 31 Product Hunt Booster)**: [Free `BeautySalon` `OfferCatalog` + `ReserveAction` JSON-LD Generator](https://beautygeo.si/tools/beautysalon-offercatalog-generator)
+- **Explicit Dataset Version Reconciliation (Zenodo v1.0.0 Archive vs. Expanded On-Site Cohorts)**:
+  - **DentalGEO**: Zenodo v1.0.0 archive (`doi:10.5281/zenodo.25267294`, CC BY 4.0) preserves the original 4-city cohort (340 CMS NPI records, 121 live-audited, 82.6% unobserved); on-site `dentalgeo.si/benchmarks` & `/datasets` extend this to our 5-metro v1.1 cohort (420 CMS NPI records, 201 live-probed, 176/201 = 87.6% absent).
+  - **MedSpaGEO**: 320 total sampled CMS NPI records = 240 core Zenodo v1.0.0 records (Miami, Beverly Hills, Scottsdale; CC BY 4.0) + 80 separate NYC on-site records (CC BY-NC 4.0; 77/80 Miami & 80/80 NYC unobserved on 2026-11-29 across 5 prompts; not verified unique clinics).
+  - **BeautyGEO**: Zenodo v1.0.0 archive covers the bi-coastal NYC SoHo & Tribeca + Beverly Hills & West Hollywood study (CC BY 4.0), complemented on-site by our 30-studio Miami Design District & Brickell audit (separate on-site terms).
