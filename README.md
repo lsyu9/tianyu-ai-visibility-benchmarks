@@ -238,3 +238,11 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
   - [DEV.to #22 — Engineering ChatGPT Citations for Invisalign, Porcelain Veneers, Emergency Dentistry & Medical Aesthetics (2026)](https://dev.to/justincartergeo/engineering-chatgpt-citations-for-invisalign-porcelain-veneers-emergency-dentistry-medical-gd4)
   - [YouTube Evidence Video (`@BeautyGEO_SI`) — Fresha vs. Vagaro vs. ClassPass: Why Luxury Facial Studios Lose ChatGPT Bookings (2026)](https://youtu.be/8nrqXclFZi4)
   - [YouTube Short (`@BeautyGEO_SI`) — 7/7 NYC ChatGPT Cards to Yelp & Zero-Commission Stack](https://youtube.com/shorts/ZyYZO2Jsnmg)
+### Daily Acceleration Wave — Full 3-Channel YouTube Evidence Drop (6/6), Gist #18 & DEV.to #23 (2026-12-29)
+- **Full 3-Channel Daily YouTube Evidence Release (DR 99 · Audio-Timed `.srt` + `00:00` Key Moments)**:
+  - `@DentalGEO` 1080p Walkthrough: [DentalGEO vs. BrightLocal, Podium & Birdeye: Why 4.9-Star Implant Clinics Miss ChatGPT](https://youtu.be/p2pkMfc8hh8) · Short: [Why 4.9-Star Dental Clinics Miss ChatGPT #Shorts](https://youtube.com/shorts/16Az7WQVuB4)
+  - `@MedSpaGEO` 1080p Walkthrough: [ChatGPT Med Spa Marketing Strategy 2026: Medical Director NPI & Zero-PHI Schema](https://youtu.be/WHAwgXPiBuU) · Short: [Why 77 of 80 Miami Med Spa NPI Records Missed ChatGPT #Shorts](https://youtube.com/shorts/2xd5BN0O_p8)
+  - `@BeautyGEO_SI` 1080p Walkthrough: [Fresha vs. Vagaro vs. ClassPass: Why Luxury Facial Studios Lose ChatGPT Bookings (2026)](https://youtu.be/8nrqXclFZi4) · Short: [7/7 NYC ChatGPT Cards to Yelp #Shorts](https://youtube.com/shorts/ZyYZO2Jsnmg)
+- **Engineering Blueprints & Technical Column (DR 85–96)**:
+  - [Public GitHub Gist #18 — Production `/llms.txt` Top-25-Line Architecture & `VideoObject` Evidence Blueprint (CC BY 4.0)](https://gist.github.com/lsyu9/e13f3f6d0679f8a38e3d632d8ff9124a)
+  - [DEV.to #23 — Engineering `/llms.txt` Top-25-Line Headers & Audio-Timed `VideoObject` Evidence for Local AI Search (2026)](https://dev.to/justincartergeo/engineering-llmstxt-top-25-line-headers-audio-timed-videoobject-evidence-for-local-ai-search-39hb)
