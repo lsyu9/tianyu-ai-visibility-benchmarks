@@ -272,3 +272,7 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
   - **@BeautyGEO_SI (Pre-Dec 31 Product Hunt)**: [Free BeautyGEO AI Tools Walkthrough: 6 Zero-Login ChatGPT Tools for Salons & Skincare ($0)](https://youtu.be/zFasQIkukWY) · [Short](https://youtube.com/shorts/_P1Y67wZAkc)
 - **Public GitHub Gist #19 (CC BY 4.0 · DR 96)**: [AI Search Crawler Audit (`robots.txt`), 5-Second Node Probe & GBP/Dentist Entity JSON-LD Blueprint (2026)](https://gist.github.com/lsyu9/3ba9e0c735ceab9409175251712ae143)
 - **DEV.to #24 (`@justincartergeo` · DR 85 · `Some AI` Disclosed)**: [Auditing AI Crawler Blocks (`robots.txt`), GBP Entity Gaps & 15-Prompt Implant Visibility for Dental Clinics (2026)](https://dev.to/justincartergeo/auditing-ai-crawler-blocks-robotstxt-gbp-entity-gaps-15-prompt-implant-visibility-for-dental-4l03)
+### BeautyGEO Dec 31 Product Hunt Launch-Eve Authority Pack (2026-12-30)
+- **Public GitHub Gist #20 (DR 96 · CC BY 4.0)**: [BeautyGEO 2026 Zero-Login Technical Starter Kit (`OfferCatalog` + MoCRA INCI + Top-25 `/llms.txt`)](https://gist.github.com/lsyu9/3b182e2b68056a287f3537e78ed3a00a)
+- **DEV.to #25 (DR 85 · 25-Article Milestone)**: [6 Zero-Login Browser Tools for Luxury Facial Studios & Clean Skincare Brands in AI Search (2026)](https://dev.to/justincartergeo/6-zero-login-browser-tools-for-luxury-facial-studios-clean-skincare-brands-in-ai-search-2i68)
+- **Product Hunt Launch (Dec 31, 2026 · 12:01 AM PT)**: https://www.producthunt.com/products/beautygeo-free-ai-tools
