@@ -276,3 +276,11 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
 - **Public GitHub Gist #20 (DR 96 · CC BY 4.0)**: [BeautyGEO 2026 Zero-Login Technical Starter Kit (`OfferCatalog` + MoCRA INCI + Top-25 `/llms.txt`)](https://gist.github.com/lsyu9/3b182e2b68056a287f3537e78ed3a00a)
 - **DEV.to #25 (DR 85 · 25-Article Milestone)**: [6 Zero-Login Browser Tools for Luxury Facial Studios & Clean Skincare Brands in AI Search (2026)](https://dev.to/justincartergeo/6-zero-login-browser-tools-for-luxury-facial-studios-clean-skincare-brands-in-ai-search-2i68)
 - **Product Hunt Launch (Dec 31, 2026 · 12:01 AM PT)**: https://www.producthunt.com/products/beautygeo-free-ai-tools
+
+### Daily Evidence Video Factory Day 3 (Flow Veo 3.1) + Gist #21 + DEV.to #26 (2026-12-31)
+- **YouTube Three-Channel Evidence Videos (6/6 LIVE · 1080p + 54s Shorts + Verified `.srt` Captions + Pinned UTM Comments)**:
+  - **@DentalGEO**: [Dentrix, Open Dental & Eaglesoft to ChatGPT: Zero-PHI Schema Guide for Implant Clinics (2026)](https://youtu.be/1piezkxl7Bs) · [Short](https://youtube.com/shorts/vranw0mPZjc)
+  - **@MedSpaGEO**: [MedSpaGEO vs. RealSelf & Yelp Ads: High-Ticket Morpheus8 AI Visibility Breakdown (2026)](https://youtu.be/1H0Eb5tEkuI) · [Short](https://youtube.com/shorts/7qcYqyAxcZw)
+  - **@BeautyGEO_SI (Dec 31 Product Hunt Launch Day)**: [Why Luxury Hair Extensions & Balayage Salons Miss ChatGPT (+ Dec 31 Product Hunt Free AI Tools)](https://youtu.be/3qCXHo9aIQI) · [Short](https://youtube.com/shorts/-2gmKReWadk)
+- **Public GitHub Gist #21 (CC BY 4.0 · DR 96)**: [MedSpaGEO 2026 Physician NPI, Morpheus8 OfferCatalog/ReserveAction JSON-LD, AI Crawler `robots.txt` & 15-Line Live Node Probe](https://gist.github.com/lsyu9/9aac74e1136dbcf2731304c4b1407c3b)
+- **DEV.to #26 (`@justincartergeo` · DR 85 · `Some AI` Disclosed)**: [MedSpaGEO vs. RealSelf & Yelp Ads: Engineering Physician NPI & Morpheus8 Entity Schema for ChatGPT Citations (2026)](https://dev.to/justincartergeo/medspageo-vs-realself-yelp-ads-engineering-physician-npi-morpheus8-entity-schema-for-chatgpt-1ng7)
