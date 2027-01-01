@@ -284,3 +284,11 @@ Operated by **Tianyu Tech Co.** All public datasets exclude 10-digit individual 
   - **@BeautyGEO_SI (Dec 31 Product Hunt Launch Day)**: [Why Luxury Hair Extensions & Balayage Salons Miss ChatGPT (+ Dec 31 Product Hunt Free AI Tools)](https://youtu.be/3qCXHo9aIQI) · [Short](https://youtube.com/shorts/-2gmKReWadk)
 - **Public GitHub Gist #21 (CC BY 4.0 · DR 96)**: [MedSpaGEO 2026 Physician NPI, Morpheus8 OfferCatalog/ReserveAction JSON-LD, AI Crawler `robots.txt` & 15-Line Live Node Probe](https://gist.github.com/lsyu9/9aac74e1136dbcf2731304c4b1407c3b)
 - **DEV.to #26 (`@justincartergeo` · DR 85 · `Some AI` Disclosed)**: [MedSpaGEO vs. RealSelf & Yelp Ads: Engineering Physician NPI & Morpheus8 Entity Schema for ChatGPT Citations (2026)](https://dev.to/justincartergeo/medspageo-vs-realself-yelp-ads-engineering-physician-npi-morpheus8-entity-schema-for-chatgpt-1ng7)
+
+### Daily Evidence Video Factory Day 4 (Flow Veo 3.1) + Gist #22 + DEV.to #27 (2027-01-01)
+- **YouTube Three-Channel Evidence Videos (6/6 LIVE · 1080p + 54s Shorts + Verified `.srt` Captions + Pinned UTM Comments)**:
+  - **@DentalGEO**: [DentalGEO vs. Weave, NexHealth & PatientPop: Upstream AI Discovery vs. Front-Desk Tools (2026)](https://youtu.be/eHUQYlLiLqE) · [Short](https://youtube.com/shorts/33QQyOqLChQ)
+  - **@MedSpaGEO**: [Free MedSpaGEO 5-Prompt & Physician NPI Schema Walkthrough ($0, Zero Login — 2026)](https://youtu.be/ny4eOIw2mcw) · [Short](https://youtube.com/shorts/0XnOUxndCM4)
+  - **@BeautyGEO_SI**: [Clean Beauty Retinol & Peptide Serums: MoCRA-Safe ChatGPT Citations Guide (2026)](https://youtu.be/EOU42g_CTQs) · [Short](https://youtube.com/shorts/3qMBW2INOzg)
+- **Public GitHub Gist #22 (CC BY 4.0 · DR 96)**: [BeautyGEO 2027 MoCRA-Safe Retinol & Peptide Serum Product+INCI JSON-LD, Top-25 /llms.txt & 25-Line Node Linter](https://gist.github.com/lsyu9/9c035e393aa1027a317d313ab02bc5e2)
+- **DEV.to #27 (`@justincartergeo` · DR 85 · `Some AI` Disclosed)**: [Clean Beauty Retinol & Peptide Serums: Engineering MoCRA-Safe Product INCI Schema & /llms.txt for ChatGPT (2027)](https://dev.to/justincartergeo/clean-beauty-retinol-peptide-serums-engineering-mocra-safe-product-inci-schema-llmstxt-for-2ohk)
